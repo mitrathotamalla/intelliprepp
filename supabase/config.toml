@@ -1,0 +1,7 @@
+project_id = "fenanariyxguwpfdyxql"
+
+[functions.analyze-speech]
+verify_jwt = false
+
+[functions.execute-code]
+verify_jwt = false
